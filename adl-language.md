@@ -245,10 +245,10 @@ Whilst user defined names can follow any case convention, the
 following conventions are used for primitive types and the ADL
 standard library, and are recommended:
 
-    1) Module names consist solely of lower case letters and numbers,
-       dot separated to indicate the hierarchy.
-    2) Type names start with an upper case letter, and follow
-       CamelCase conventions.
-    3) Field names start with a lower case letter, and follow
-       camelCase conventions.
+  1. Module names consist solely of lower case letters and numbers,
+     dot separated to indicate the hierarchy.
+  2. Type names start with an upper case letter, and follow
+     CamelCase conventions.
+  3. Field names start with a lower case letter, and follow
+     camelCase conventions.
 
